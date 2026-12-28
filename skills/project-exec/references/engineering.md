@@ -19,9 +19,9 @@ Include only what integration requires. Cover the URL, HTTP method, request fiel
 
 ## Make the main flow easy to follow
 
-Assess correctness, performance, readability, consistency, compatibility, and maintenance cost together. Do not optimize for counts of lines, layers, design patterns, or safeguards or treat those counts as evidence of quality. Name classes, methods, and variables for business meaning. Avoid vague names like `handle`, `process`, or `check`. Make sources, core decisions, transformations, and results visible along the main path.
+Read the code from the caller's perspective. Keep sources, decisions, transformations, and results visible in execution order. A clear sequence can stay in one method regardless of length. Name classes, methods, and variables for business meaning. Avoid vague names like `handle`, `process`, or `check`. Assess correctness, performance, readability, consistency, compatibility, and maintenance cost together. Do not optimize for counts of lines, layers, design patterns, or safeguards or treat those counts as evidence of quality.
 
-- Give new classes a clear, lasting responsibility. Usually keep simple validation, null or boolean checks, defaults, single conversions, small assembly steps, and one-off state checks inline.
+- Give new classes a clear, lasting responsibility. Keep simple one-off checks, defaults, conversions, calls, assignments, and small assembly steps inline. Avoid wrappers that only forward a call.
 - Extract a method only for independent meaning, proven reuse, a clear reduction in complexity, a framework extension point, or real verification or maintenance value. Consider the effort to understand the whole flow. Avoid splitting for line counts, formal layering, shorter main methods, or speculative reuse.
 - Avoid single-use utilities, helpers, wrappers, and empty layers that serve no independent purpose. Never duplicate logic just to reduce method counts. Keep details from overwhelming a single method.
 

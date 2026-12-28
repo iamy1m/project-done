@@ -8,6 +8,10 @@ Compare the actual version and verification results at each level with the accep
 
 Where relevant, explain release dependencies, order, monitoring signals, stop or rollback conditions, recoverable version, recovery steps, and how to verify recovery. Assess data writes and external effects separately. Reverting code does not guarantee data recovery. Distinguish prepared instructions from actions taken.
 
+## Suggest a useful follow-up
+
+When a delivery reveals a useful lesson, briefly suggest a specific topic and explain its value. At a milestone or project close, offer a retrospective on a decision that changed the outcome. For a difficult incident, suggest a case study of the diagnosis. For recurring review or integration problems, propose a reusable practice backed by evidence. At maintenance handoffs, offer a walkthrough of the critical path where useful. Skip routine updates and repeated offers without new evidence. Use Project Retro when available. Check permission to produce the material separately from permission to save it or change the workflow.
+
 ## Guide human review
 
 Help the user open the exact candidate and inspect it in order. Identify the absolute workspace path, repository, branch or detached HEAD, starting and candidate versions, and uncommitted and untracked content. Include key independent findings, fixes, verification after fixes, and decisions still requiring human judgment.
@@ -17,6 +21,8 @@ Choose a reading order based on risk. At each stop give the repository-relative 
 ## Verify integration and worktree status
 
 Hand off or integrate only as authorized. Protect existing changes in the target workspace. Compare actual commits and target code on the agreed integration branch with the review evidence, including manual changes and work by others. After cherry-picks or squash merges, inspect the actual target diff. A branch name, local commit, worktree test, or report of a merge alone cannot establish that the complete candidate reached the target. Record differences and results of affected reviews and regression checks. Mark inaccessible checks as pending.
+
+After a commit, integration, or feedback from the user, compare the latest decision and actual changes with the recorded candidate, pending reports, and verification results. Identify what still applies, flag stale or missing evidence, and repeat affected checks within scope. Update records only with current permission. Otherwise hand off the discrepancy and missing evidence in chat.
 
 For each worktree include review, integration, and usage status alongside the candidate details. State if there is no candidate commit or usage is unknown. Apply the [worktree criteria](workspace.md) individually. List what to retain or consider for removal, why, blockers, and supported next actions. Cleanup requires permission.
 

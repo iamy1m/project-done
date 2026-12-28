@@ -1,6 +1,6 @@
 ---
 name: project-retro
-description: Use for project retrospectives, incident postmortems, engineering lessons, growth reviews, or guided code walkthroughs such as "walk me through this feature" or "help me get familiar with this project". Suggest a retrospective at project close and reusable lessons when relevant. Wait for confirmation. Automatically document significant findings or the end of a difficult production investigation only with applicable maintenance permission. Routine status updates, debugging, development, and code review alone do not trigger a retrospective or walkthrough.
+description: Use for project retrospectives, incident postmortems, engineering lessons, growth reviews, or guided code walkthroughs such as "walk me through this feature" or "help me get familiar with this project". At major milestones or project close, suggest a retrospective when evidence points to a useful lesson. Wait for confirmation. Automatically document significant findings or the end of a difficult production investigation only with applicable maintenance permission. Routine status updates, debugging, development, and code review alone do not trigger a retrospective or walkthrough.
 ---
 
 # Project Retro
@@ -13,13 +13,15 @@ Use the user's language for replies and records unless instructed otherwise. Def
 
 When the user asks for a retrospective, walkthrough, lesson, search, or summary, proceed within the stated scope without asking again. Deliver in chat by default. If the user asks only to discuss or inspect, specifies read-only work, or prohibits saving, do not write anything, even with standing maintenance permission.
 
-When the user has made no direct request, look for these opportunities in the current conversation.
+Without a direct request, look for these opportunities in the current conversation.
 
-- At project close, **suggest a retrospective** and identify a decision or outcome worth revisiting. Wait for confirmation before conducting it.
-- For a transferable practice, a mistake likely to recur, or a useful tradeoff, **propose a personal lesson** and explain why it matters. Wait for confirmation before developing the lesson. A brief reminder is fine for a particularly valuable insight.
+- At a major milestone such as review, verification, handoff, or project close, **suggest a retrospective** when a success, change of plan, or missed risk could inform a future decision. Name the evidence and what it could help the user do next time. For example, if a timing test exposed a race, suggest reviewing which interleavings to test earlier.
+- For a transferable practice, a mistake likely to recur, or a useful tradeoff, **propose a personal lesson** and explain where it could help.
 - For a **difficult production incident** with applicable maintenance permission, automatically record significant findings as they emerge and the outcome when the investigation ends. If the issue remains unresolved, you can still record what has been ruled out and what to check next. Without permission, suggest documenting it and stop there.
 
-Describe the proposed deliverable. If saving is involved, specify its category and location. Verify permission separately by category, project, directory, and duration. A one-time request applies once. Development, troubleshooting, and Project Log permissions grant no retrospective write access. Permission to record an incident does not authorize turning it into a personal lesson. No background job is needed.
+Before making an offer, check the conversation and records you may read. Combine related topics and respect refusals and deferrals. Skip anything already suggested or covered unless new evidence changes the lesson. Briefly describe the proposed deliverable and wait for confirmation before conducting a retrospective or developing a lesson. Continue other authorized work.
+
+If saving is involved, specify its category and location. Verify permission separately by category, project, directory, and duration. A one-time request applies once. Development, troubleshooting, and Project Log permissions grant no retrospective write access. Permission to record an incident does not authorize turning it into a personal lesson. No background job is needed.
 
 ## Work from evidence
 

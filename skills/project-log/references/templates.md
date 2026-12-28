@@ -19,7 +19,7 @@ Adapt these examples to the existing layout and stable names. Placeholders canno
 
 {When and how maintenance was authorized, exact scope, one-time or ongoing, and maintainer}
 {Repositories or systems, absolute workspace paths, branches and baselines, existing changes, and when checked}
-{Relevant assignments, dependencies, and report locations}
+{Assignments, dependencies, report paths and writers, and who may update shared records}
 
 | Task | Current status and next step | Evidence |
 | --- | --- | --- |
@@ -58,13 +58,13 @@ Use `<progress-root>/issues/<date>-<issue>.md` for a new layout. Keep legacy pat
 
 ## Stage report
 
-Use `agent/<requirement>-<assignment-or-session>-<stage>.md`. Mark drafts as unsubmitted. For significant changes, submit a separate report immediately if useful so dependent parties can find it. Use the project's existing label for pending handoffs in the title. If none exists, indicate the pending handoff in the language of the record, for example "Pending handoff" in English.
+Use the assigned path. If authorized to choose a filename, follow existing conventions or use `agent/<requirement>-<assignment-or-session>-<stage>.md`. Mark drafts as unsubmitted. Label pending handoffs in the title in the project's language. Keep submitted reports intact. In a supplement, identify the original report and the candidate the new evidence covers.
 
 ```markdown
 # {Requirement} · {Author and stage}
 {Project, assignment, date, and submission status}
-- **Completed** {Actual results, workspace, baseline, candidate differences, paths, and key symbols}
-- **Verified** {Method, environment, results, evidence location, and gaps}
+- **Completed** {Actual results, workspace, baseline, candidate identifier and differences, paths, and key symbols}
+- **Verified** {Review findings, test methods, environment, results, fixes, retests, evidence locations, and gaps}
 - **Changes and impact** {Related contracts, confirmed changes and evidence, pending proposals, affected parties, and actual notification status}
 - **Next step** {Blockers, outstanding work, and specific records the lead should update}
 ```

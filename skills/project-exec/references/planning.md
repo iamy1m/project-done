@@ -15,13 +15,13 @@ Assess business impact, scope of writes, consequences of failure, and ease of re
 
 | Risk | Plan and acceptance |
 | --- | --- |
-| Low, such as a wording change in one view | One sentence can cover the entry point, scope, and visible outcome. Once approved and authorized, perform necessary checks and self-review. Usually skip delegation, a separate worktree, and project records. |
+| Low, such as a wording change in one view | One sentence can cover the entry point, scope, and visible outcome. Once approved and authorized, perform necessary checks and self-review. Usually skip delegation, a separate worktree, and starting a project log. Honor existing [reporting duties](collaboration.md). |
 | Medium, such as an API field or new query | Check callers and data sources. List compatibility, failure, boundary, performance, and regression scenarios. Arrange review based on impact. |
 | High, such as core writes or cross-service transactions | Trace all relevant paths before implementation. Define failure boundaries, recovery, independent review, and requirements for real performance, reliability, and integration checks. |
 
 ## Present the plan for a decision
 
-Explain the recommended behavior and call flow, where and how much to change, what to reuse, why, and at what cost. Challenge assumptions that conflict with the evidence. Explain the impact and suggest a better option. Compare genuine alternatives against the same constraints. Avoid complexity introduced just to offer choices. If the current behavior meets the goal, finish with the necessary verification.
+Explain the recommended behavior and call flow, where and how much to change, what to reuse, why, and at what cost. For each proposed mechanism, identify the concrete need and test whether a [simpler implementation](engineering.md) would suffice. Challenge assumptions that conflict with the evidence. Explain the impact and suggest a better option. Compare genuine alternatives against the same constraints. Avoid complexity introduced just to offer choices. If the current behavior meets the goal, finish with the necessary verification.
 
 Specify the initial state, inputs, action, observable business result, and verification method. Cover normal, failure, boundary, compatibility, performance, and reliability cases according to risk. For duplicate submission prevention, verify both that repeat requests have no duplicate effect and that the first valid request succeeds.
 

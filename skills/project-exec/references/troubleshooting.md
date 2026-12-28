@@ -12,7 +12,7 @@ Establish the environment and running version, timing, affected parties, expecte
 
 Inspect accessible code, fields, and log formats first. Ask the user only for evidence that could affect the diagnosis. Give minimal, ready-to-use steps with purpose, environment, entry point, time window and time zone, business scope, required parameters, expected records, and how to interpret them.
 
-- Provide a parameterized, read-only `SELECT` using verified tables, columns, ownership filters, and indexes. Bound the scope, returned columns, and row count. Explain parameter sources and potential cost. If schema details are missing, request minimal metadata first. Avoid guessed names and unbounded scans. Check the environment and execution permission even for reads.
+- Follow [database access and query rules](database.md). Provide a parameterized, read-only `SELECT` using verified tables, columns, ownership filters, and indexes. Bound the scope, returned columns, and row count. Explain parameter sources and potential cost. If schema details are missing, request minimal metadata first. Avoid guessed names and unbounded scans. Check the environment and execution permission even for reads.
 - Use the actual log location and format for read-only commands or filters. Specify timing, correlation identifiers, expected excerpts, and what to redact. Use explicit placeholders for unknowns. Keep credentials out of commands and avoid requesting entire sensitive logs.
 - For jobs, APIs, or UI actions, flag writes and external calls. Give parameters, the required number of executions, stop conditions, and expected observations. Leave execution to the designated operator. Check uncertain status before triggering anything again.
 
